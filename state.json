@@ -2339,6 +2339,8 @@
     "event:15800066",
     "event:15800067",
     "event:15800068",
+    "event:15801405",
+    "event:15801406",
     "hoyts:308808",
     "hoyts:308810",
     "hoyts:308812",
@@ -4427,7 +4429,7 @@
     "IMAX Sydney": "no Doomsday sessions yet \u00b7 booking open to 20 Jan 2027"
   },
   "last_error_alert": "2026-08-22T23:19:11.267429+00:00",
-  "last_heartbeat": "2026-12-02T09:29:43.850564+00:00",
+  "last_heartbeat": "2026-12-03T11:58:15.452459+00:00",
   "on_sale": true,
   "telegram_offset": 134067330
 }
