@@ -3545,6 +3545,7 @@
     "hoyts:386185",
     "hoyts:386186",
     "hoyts:386187",
+    "hoyts:386520",
     "hoyts:386602",
     "hoyts:386714",
     "hoyts:386725",
@@ -4452,7 +4453,7 @@
   "announced_on_sale": true,
   "chain_status": {
     "Event": "on sale \u2014 2103 sessions",
-    "HOYTS": "on sale \u2014 2067 sessions"
+    "HOYTS": "on sale \u2014 2068 sessions"
   },
   "imax_failing_since": {},
   "imax_status": {
