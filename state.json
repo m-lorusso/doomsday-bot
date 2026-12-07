@@ -4388,6 +4388,9 @@
     "hoyts:517167",
     "hoyts:517174",
     "hoyts:517177",
+    "hoyts:517911",
+    "hoyts:517947",
+    "hoyts:518012",
     "hoyts:85701",
     "hoyts:85702",
     "hoyts:85703",
@@ -4482,12 +4485,13 @@
     "hoyts:88618",
     "hoyts:88629",
     "hoyts:88632",
-    "hoyts:88635"
+    "hoyts:88635",
+    "hoyts:89084"
   ],
   "announced_on_sale": true,
   "chain_status": {
     "Event": "on sale \u2014 2122 sessions",
-    "HOYTS": "on sale \u2014 1892 sessions"
+    "HOYTS": "on sale \u2014 2077 sessions"
   },
   "imax_failing_since": {},
   "imax_status": {
@@ -4497,5 +4501,5 @@
   "last_error_alert": "2026-08-22T23:19:11.267429+00:00",
   "last_heartbeat": "2026-12-07T01:08:54.206629+00:00",
   "on_sale": true,
-  "telegram_offset": 134067330
+  "telegram_offset": 134067331
 }
