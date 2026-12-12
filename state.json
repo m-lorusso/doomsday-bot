@@ -5193,12 +5193,46 @@
     "hoyts:88629",
     "hoyts:88632",
     "hoyts:88635",
-    "hoyts:89084"
+    "hoyts:88856",
+    "hoyts:88858",
+    "hoyts:89084",
+    "hoyts:89102",
+    "hoyts:89105",
+    "hoyts:89111",
+    "hoyts:89113",
+    "hoyts:89122",
+    "hoyts:89126",
+    "hoyts:89127",
+    "hoyts:89128",
+    "hoyts:89130",
+    "hoyts:89132",
+    "hoyts:89133",
+    "hoyts:89135",
+    "hoyts:89136",
+    "hoyts:89137",
+    "hoyts:89140",
+    "hoyts:89142",
+    "hoyts:89145",
+    "hoyts:89151",
+    "hoyts:89162",
+    "hoyts:89165",
+    "hoyts:89167",
+    "hoyts:89169",
+    "hoyts:89172",
+    "hoyts:89173",
+    "hoyts:89175",
+    "hoyts:89177",
+    "hoyts:89179",
+    "hoyts:89182",
+    "hoyts:89183",
+    "hoyts:89186",
+    "hoyts:89187",
+    "hoyts:89202"
   ],
   "announced_on_sale": true,
   "chain_status": {
     "Event": "on sale \u2014 2182 sessions",
-    "HOYTS": "on sale \u2014 2710 sessions"
+    "HOYTS": "on sale \u2014 2755 sessions"
   },
   "imax_failing_since": {},
   "imax_status": {
@@ -5206,7 +5240,7 @@
     "IMAX Sydney": "no Doomsday sessions yet \u00b7 booking open to 20 Jan 2027"
   },
   "last_error_alert": "2026-08-22T23:19:11.267429+00:00",
-  "last_heartbeat": "2026-12-11T01:24:41.753383+00:00",
+  "last_heartbeat": "2026-12-12T08:30:02.458065+00:00",
   "on_sale": true,
   "telegram_offset": 134067331
 }
