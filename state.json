@@ -3983,6 +3983,22 @@
     "event:15828290",
     "event:15828291",
     "event:15828305",
+    "event:15828886",
+    "event:15828889",
+    "event:15828890",
+    "event:15828891",
+    "event:15828899",
+    "event:15828901",
+    "event:15828902",
+    "event:15828917",
+    "event:15828919",
+    "event:15828924",
+    "event:15828925",
+    "event:15828929",
+    "event:15828930",
+    "event:15828931",
+    "event:15828941",
+    "event:15828948",
     "hoyts:308808",
     "hoyts:308810",
     "hoyts:308812",
@@ -7894,8 +7910,8 @@
   ],
   "announced_on_sale": true,
   "chain_status": {
-    "Event": "on sale \u2014 1976 sessions",
-    "HOYTS": "on sale \u2014 2137 sessions"
+    "Event": "on sale \u2014 1849 sessions",
+    "HOYTS": "on sale \u2014 2008 sessions"
   },
   "imax_failing_since": {},
   "imax_status": {
