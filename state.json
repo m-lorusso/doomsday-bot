@@ -4065,6 +4065,13 @@
     "event:15829412",
     "event:15829421",
     "event:15829426",
+    "event:15829463",
+    "event:15829466",
+    "event:15829471",
+    "event:15829476",
+    "event:15829477",
+    "event:15829478",
+    "event:15829479",
     "hoyts:308808",
     "hoyts:308810",
     "hoyts:308812",
@@ -8722,8 +8729,8 @@
   ],
   "announced_on_sale": true,
   "chain_status": {
-    "Event": "on sale \u2014 1179 sessions",
-    "HOYTS": "on sale \u2014 2071 sessions"
+    "Event": "on sale \u2014 1078 sessions",
+    "HOYTS": "on sale \u2014 1967 sessions"
   },
   "imax_failing_since": {},
   "imax_status": {
@@ -8731,7 +8738,7 @@
     "IMAX Sydney": "no Doomsday sessions yet \u00b7 booking open to 20 Jan 2027"
   },
   "last_error_alert": "2026-08-22T23:19:11.267429+00:00",
-  "last_heartbeat": "2026-12-23T02:51:37.803013+00:00",
+  "last_heartbeat": "2026-12-24T08:06:42.851480+00:00",
   "on_sale": true,
   "telegram_offset": 134067331
 }
