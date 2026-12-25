@@ -8813,8 +8813,8 @@
   ],
   "announced_on_sale": true,
   "chain_status": {
-    "Event": "on sale \u2014 1027 sessions",
-    "HOYTS": "on sale \u2014 1921 sessions"
+    "Event": "on sale \u2014 1003 sessions",
+    "HOYTS": "on sale \u2014 1879 sessions"
   },
   "imax_failing_since": {},
   "imax_status": {
@@ -8822,7 +8822,7 @@
     "IMAX Sydney": "no Doomsday sessions yet \u00b7 booking open to 20 Jan 2027"
   },
   "last_error_alert": "2026-08-22T23:19:11.267429+00:00",
-  "last_heartbeat": "2026-12-24T08:06:42.851480+00:00",
+  "last_heartbeat": "2026-12-25T15:05:20.962743+00:00",
   "on_sale": true,
   "telegram_offset": 134067331
 }
