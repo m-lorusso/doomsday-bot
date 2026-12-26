@@ -4072,6 +4072,7 @@
     "event:15829477",
     "event:15829478",
     "event:15829479",
+    "event:15829816",
     "hoyts:308808",
     "hoyts:308810",
     "hoyts:308812",
@@ -8813,8 +8814,8 @@
   ],
   "announced_on_sale": true,
   "chain_status": {
-    "Event": "on sale \u2014 960 sessions",
-    "HOYTS": "on sale \u2014 1845 sessions"
+    "Event": "on sale \u2014 882 sessions",
+    "HOYTS": "on sale \u2014 1765 sessions"
   },
   "imax_failing_since": {},
   "imax_status": {
