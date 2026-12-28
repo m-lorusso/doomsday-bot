@@ -8815,14 +8815,12 @@
   ],
   "announced_on_sale": true,
   "chain_status": {
-    "Event": "on sale \u2014 580 sessions",
-    "HOYTS": "on sale \u2014 1232 sessions"
+    "Event": "on sale \u2014 528 sessions",
+    "HOYTS": "on sale \u2014 1407 sessions"
   },
-  "imax_failing_since": {
-    "HOYTS": "2026-12-27T22:57:04.432307+00:00"
-  },
+  "imax_failing_since": {},
   "imax_status": {
-    "Blacktown IMAX": "ERROR: Blacktown: https://apim-aea.hoyts.com.au/cinemaapi-au-live/api/sessions/WESCIN: expected JSON, got '[{\"id\":383805,\"cinem",
+    "Blacktown IMAX": "no Doomsday sessions yet \u00b7 IMAX screen booked to 6 Jan 2027",
     "IMAX Sydney": "no Doomsday sessions yet \u00b7 booking open to 20 Jan 2027"
   },
   "last_error_alert": "2026-08-22T23:19:11.267429+00:00",
