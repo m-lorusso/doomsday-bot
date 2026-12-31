@@ -5240,6 +5240,8 @@
     "event:15843854",
     "event:15843859",
     "event:15843960",
+    "event:15844369",
+    "event:15844372",
     "hoyts:308808",
     "hoyts:308810",
     "hoyts:308812",
@@ -9992,12 +9994,12 @@
   ],
   "announced_on_sale": true,
   "chain_status": {
-    "Event": "on sale \u2014 1109 sessions",
-    "HOYTS": "on sale \u2014 777 sessions"
+    "Event": "on sale \u2014 1030 sessions",
+    "HOYTS": "on sale \u2014 714 sessions"
   },
   "imax_failing_since": {},
   "imax_status": {
-    "Blacktown IMAX": "no Doomsday sessions yet \u00b7 IMAX screen booked to 6 Jan 2027",
+    "Blacktown IMAX": "no Doomsday sessions yet \u00b7 IMAX screen booked to 8 Jan 2027",
     "IMAX Sydney": "no Doomsday sessions yet \u00b7 booking open to 20 Jan 2027"
   },
   "last_error_alert": "2026-08-22T23:19:11.267429+00:00",
